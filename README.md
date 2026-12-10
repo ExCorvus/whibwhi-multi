@@ -1,10 +1,13 @@
+> **This project has moved to [git.whibwhi.dev/ExCorvus/whibwhi](https://git.whibwhi.dev/ExCorvus/whibwhi).**
+> This GitHub repository is its earlier home.
+
 # whibwhi-multi
 
 A fork of whibwhi with the premise of running the same PC shell for other console games as well. The parent
 repository stays the instance for one specific game.
 
-A shell that hosts an original console-game executable (PE64) on a PC. Original work by ExCorvus
-([ExCorvus](https://github.com/ExCorvus)); written with AI assistance.
+A shell that hosts an original console-game executable (PE64) on a PC. Original work by
+[ExCorvus](https://github.com/ExCorvus); written with AI assistance.
 
 The hosted executable is the source; the runtime here is our own code. You need your own copy of whatever you
 host — this repository contains no game data, no keys and no executable, and nothing here decrypts or bypasses
